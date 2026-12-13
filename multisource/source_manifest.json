@@ -1,0 +1,15 @@
+{
+  "updated_at": "2026-12-13T14:19:21+00:00",
+  "sources": {
+    "company_tickers": {
+      "url": "https://www.sec.gov/files/company_tickers.json",
+      "valid_records": 10338,
+      "saved_as": "company_tickers_2026.json"
+    },
+    "company_tickers_exchange": {
+      "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "valid_records": 10338,
+      "saved_as": "company_tickers_exchange.json"
+    }
+  }
+}
